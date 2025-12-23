@@ -1,0 +1,56 @@
+20:35:47.628 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Lax\Desktop\eclipse-workspace\Selenium workspace\OpencartV121\master.xml
+
+20:36:36.765 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Lax\Desktop\eclipse-workspace\Selenium workspace\OpencartV121\master.xml
+
+20:36:39.811 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+20:36:39.890 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on MyAccount ****
+20:36:40.757 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on Register ****
+20:36:40.759 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Providing Cust details ****
+20:36:42.349 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Validating Expected Message ****
+20:36:42.376 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Test finished for TC001 
+20:37:03.535 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Lax\Desktop\eclipse-workspace\Selenium workspace\OpencartV121\master.xml
+
+20:37:06.930 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+20:37:07.014 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on MyAccount ****
+20:37:08.002 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on Register ****
+20:37:08.004 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Providing Cust details ****
+20:37:09.549 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Validating Expected Message ****
+20:37:09.571 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Test finished for TC001 
+20:42:43.842 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Lax\Desktop\eclipse-workspace\Selenium workspace\OpencartV121\Crossbrowser.xml
+
+20:42:47.103 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+20:42:47.181 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on MyAccount ****
+20:42:47.854 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on Register ****
+20:42:47.856 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Providing Cust details ****
+20:42:49.562 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Validating Expected Message ****
+20:42:49.588 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Test finished for TC001 
+20:42:52.495 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+20:42:52.559 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on MyAccount ****
+20:42:53.215 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on Register ****
+20:42:53.216 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Providing Cust details ****
+20:42:54.700 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Validating Expected Message ****
+20:42:54.722 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Test finished for TC001 
+20:42:59.918 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+20:43:00.004 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on MyAccount ****
+20:43:00.646 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on Register ****
+20:43:00.647 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Providing Cust details ****
+20:43:01.876 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Validating Expected Message ****
+20:43:01.891 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Test finished for TC001 
+20:44:08.282 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Lax\Desktop\eclipse-workspace\Selenium workspace\OpencartV121\Crossbrowser.xml
+
+20:44:11.626 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+20:44:11.626 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+20:44:11.777 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on MyAccount ****
+20:44:11.782 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on MyAccount ****
+20:44:12.544 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on Register ****
+20:44:12.546 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Providing Cust details ****
+20:44:12.827 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on Register ****
+20:44:12.828 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *** Providing Cust details ****
+20:44:14.095 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+20:44:14.181 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on MyAccount ****
+20:44:14.576 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Validating Expected Message ****

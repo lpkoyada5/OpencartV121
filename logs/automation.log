@@ -1,0 +1,34 @@
+00:29:22.563 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+00:29:22.567 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+00:29:22.567 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+00:29:22.567 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+00:29:24.999 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+00:29:25.101 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+00:29:26.048 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TC001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@1046d517] 273850985
+00:29:26.049 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+00:29:26.049 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+00:29:26.049 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+00:29:26.049 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+00:46:31.164 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Lax\Desktop\eclipse-workspace\Selenium workspace\OpencartV121\master.xml"
+00:46:31.335 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.setup(java.lang.String,java.lang.String)[pri:0, instance:null] -1422203584
+00:46:31.336 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+00:46:31.339 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+00:46:31.339 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+00:46:31.339 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+00:46:31.346 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.tearDown()[pri:0, instance:null] 829687191
+00:46:31.346 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+00:46:31.346 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+00:46:31.346 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+00:46:31.346 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+00:46:31.351 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TC001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@1046d517] 273850985
+00:46:31.351 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+00:46:31.351 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+00:46:31.352 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+00:46:31.352 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+00:46:32.146 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+00:46:32.202 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+00:46:33.130 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TC001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@1046d517] 273850985
+00:46:33.130 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+00:46:33.130 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+00:46:33.130 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+00:46:33.130 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES

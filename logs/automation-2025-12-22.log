@@ -1,0 +1,49 @@
+18:49:00.808 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+18:49:00.811 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+18:49:00.811 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+18:49:00.820 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TC001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@16414e40] 374152082
+18:49:00.820 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TC002_LoginTest.verify_login()[pri:0, instance:testCases.TC002_LoginTest@6ad3381f] 492149343
+18:49:00.830 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+18:49:00.833 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+18:49:00.833 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+18:49:00.833 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+18:49:00.840 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Lax\Desktop\eclipse-workspace\Selenium workspace\OpencartV121\grouping.xml
+
+18:49:03.921 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+18:49:04.002 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on MyAccount ****
+18:49:04.880 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on Register ****
+18:49:04.882 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Providing Cust details ****
+18:49:06.371 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Validating Expected Message ****
+18:49:06.399 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Test finished for TC001 
+18:49:09.457 [main] INFO  testCases.TC002_LoginTest - ****Starting TC002_Login Page****
+18:49:11.134 [main] INFO  testCases.TC002_LoginTest - ****Starting TC002_Login Page****
+18:52:36.378 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Lax\Desktop\eclipse-workspace\Selenium workspace\OpencartV121\master.xml"
+18:52:36.521 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.setup(java.lang.String,java.lang.String)[pri:0, instance:null] -1422203584
+18:52:36.521 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+18:52:36.532 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+18:52:36.532 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+18:52:36.533 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+18:52:36.533 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.tearDown()[pri:0, instance:null] 829687191
+18:52:36.533 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+18:52:36.533 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+18:52:36.534 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+18:52:36.534 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+18:52:36.538 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TC001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@4b23c30a] 1261408348
+18:52:36.538 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+18:52:36.538 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+18:52:36.538 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+18:52:36.539 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+18:52:37.433 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_Registration ****
+18:52:37.485 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+18:52:38.476 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TC001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@4b23c30a] 1261408348
+18:52:38.476 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+18:52:38.476 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+18:52:38.476 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+18:52:38.477 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+18:55:47.651 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Lax\Desktop\eclipse-workspace\Selenium workspace\OpencartV121\master.xml"
+18:55:47.797 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.setup(java.lang.String,java.lang.String)[pri:0, instance:null] -1422203584
+18:55:47.797 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+18:55:47.806 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+18:55:47.807 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+18:55:47.807 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
